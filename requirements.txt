@@ -1,0 +1,11 @@
+# Core ML
+torch>=2.0.0
+numpy>=1.24.0
+
+# SC2 Integration (optional — mock env available for testing)
+# pysc2>=3.0.0
+# sc2reader>=0.8.0
+
+# Training utilities
+tensorboard>=2.12.0
+tqdm>=4.65.0
