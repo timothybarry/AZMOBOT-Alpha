@@ -1,5 +1,5 @@
 # AZMOBOT — Integrated Multi-Technique StarCraft II AI
-
+ 
 An "all parts moving" StarCraft II bot where Imitation Learning, Reinforcement Learning, and GANs work together at runtime — not in isolation.
 
 ## Architecture: How IL + RL + GAN Stitch Together
